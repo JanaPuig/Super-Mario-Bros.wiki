@@ -6,20 +6,21 @@
 ![SuperMarioBros Logo](https://upload.wikimedia.org/wikipedia/commons/2/2b/Super_Mario_Bros._Logo.svg)
 
 ## About the game
-Super Mario Bros es un videojuego de plataformas desarrollado y publicado por Nintendo en 1985. El juego sigue las aventuras de Mario, un fontanero que intenta rescatar a la Princesa Peach del malvado Bowser. Se considera uno de los títulos más icónicos de la historia de los videojuegos y un pilar fundamental del género de plataformas.
+_Super Mario Bros_ is a platform video game developed and published by Nintendo in 1985. The game follows the adventures of Mario, a plumber who tries to rescue Princess Peach from the evil Bowser. It is considered one of the most iconic titles in video game history and a cornerstone of the platformer genre.
 
 ## Our Objective
-Nuestro objetivo es recrear el primer nivel del videojuego original usando el lenguaje C++ y el motor de físicas Box2D en Visual Studio.
+Our objective is to recreate the first level of the original video game using the C++ programming language and the Box2D physics engine in Visual Studio.
 
 ## Gameplay
-El jugador controla a Mario (o a su hermano Luigi en modo multijugador) a través de niveles llenos de enemigos y obstáculos. Los jugadores deben moverse lateralmente, saltar y correr para esquivar peligros, recoger monedas y desbloquear potenciadores como el hongo que aumenta el tamaño de Mario o la flor de fuego que le permite lanzar bolas de fuego. 
-De momento, solo hay implementado el nivel 1, pero los niveles incluyen diferentes tipos de terreno, como praderas, cuevas subterráneas, mundos acuáticos y castillos llenos de trampas.
+
+The player controls Mario (or his brother Luigi in multiplayer mode) through levels filled with enemies and obstacles. Players must move sideways, jump, and run to avoid dangers, collect coins, and unlock power-ups like the mushroom that increases Mario's size or the fire flower that allows him to throw fireballs. 
+For now, only level 1 has been implemented, but the levels include different types of terrain, such as grasslands, underground caves, aquatic worlds, and castles filled with traps.
 
 ## Controls
-* Moverse a la izquierda/derecha: A/D
-* Saltar: Espacio/W
-* Correr/Disparar: Control Izquierdo 
-* Agacharse: S 
+* Move left/right: A/D
+* Jump: Space/W
+* Run/Shoot: Left Control
+* Crouch: S
 
 ## List of Features Implemented
 
