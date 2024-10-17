@@ -20,6 +20,6 @@ De momento, solo hay implementado el nivel 1, pero los niveles incluyen diferent
 ## List of Features Implemented
 
 ## Team Members
+![Foto nostre]()
 ### Jana Puig & Toni Llovera
-
 
