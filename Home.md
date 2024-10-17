@@ -1,5 +1,5 @@
 # Super-Mario-Bros
-![SuperMarioBros Logo](https://drive.google.com/file/d/1696MFAnZ705kd220fqHuwiI_ac1yk1EJ/view?usp=drive_link)
+![SuperMarioBros Logo](https://drive.google.com/drive/u/0/folders/1cJ3TPZI-akrS1BFoyQ10G-__tTr_vEal)
 
 ## About the game
 
