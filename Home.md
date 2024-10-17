@@ -11,10 +11,10 @@ Nuestro objetivo es recrear el primer nivel del videojuego original usando el le
 El jugador controla a Mario (o a su hermano Luigi en modo multijugador) a través de niveles llenos de enemigos y obstáculos. Los jugadores deben moverse lateralmente, saltar y correr para esquivar peligros, recoger monedas y desbloquear potenciadores como el hongo que aumenta el tamaño de Mario o la flor de fuego que le permite lanzar bolas de fuego. De momento, solo hay implementado el nivel 1, pero los niveles incluyen diferentes tipos de terreno, como praderas, cuevas subterráneas, mundos acuáticos y castillos llenos de trampas.
 
 ## Controls
-Moverse a la izquierda/derecha: A/D
-Saltar: Espacio/W
-Correr/Disparar: Control Izquierdo 
-Agacharse: S 
+* Moverse a la izquierda/derecha: A/D
+* Saltar: Espacio/W
+* Correr/Disparar: Control Izquierdo 
+* Agacharse: S 
 
 ## List of Features Implemented
 
