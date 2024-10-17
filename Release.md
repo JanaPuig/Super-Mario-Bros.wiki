@@ -24,6 +24,10 @@ For now, only level 1 has been implemented, but the levels include different typ
 * Crouch: S
 
 ## List of Features Implemented
+* 
+* 
+* 
+* 
 
 ## Team Members
 ![Foto nostre]()
