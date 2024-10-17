@@ -26,7 +26,7 @@ For now, only level 1 has been implemented, but the levels include different typ
 * H Shows / hides a help menu showing the keys
 * F9 Visualize the colliders / logic
 * F10 God Mode (fly around, cannot be killed)
-*F11 Enable/Disable FPS cap to 30
+* F11 Enable/Disable FPS cap to 30
 
 ## List of Features Implemented
 * 
