@@ -1,2 +1,2 @@
 # Latest Release
-* Download the latest Release Here
+* Download the Latest Release here:
