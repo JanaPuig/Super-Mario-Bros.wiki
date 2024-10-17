@@ -1,5 +1,5 @@
 # Super-Mario-Bros
-![SuperMarioBros Logo](https://drive.google.com/file/d/1696MFAnZ705kd220fqHuwiI_ac1yk1EJ/view?usp=sharing)
+![SuperMarioBros Logo](https://upload.wikimedia.org/wikipedia/commons/2/2b/Super_Mario_Bros._Logo.svg)
 
 ## About the game
 
