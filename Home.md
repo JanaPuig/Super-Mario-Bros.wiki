@@ -1,4 +1,15 @@
-# Super Mario Bros!
+# Super-Mario-Bros
 
-##Short Description
+## About the game
+
+## Our Objective
+
+## Gameplay
+
+## Controls
+
+## List of Features Implemented
+
+## Team Members
+
 
