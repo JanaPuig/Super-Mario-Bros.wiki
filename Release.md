@@ -1,6 +1,6 @@
 
 # Latest Release
-* Download the Latest Release here:
+* Download the Latest Release here: https://github.com/JanaPuig/Super-Mario-Bros/releases/tag/Alpha
 * Download the Source Code Here:
 
 # Super Mario Bros 
