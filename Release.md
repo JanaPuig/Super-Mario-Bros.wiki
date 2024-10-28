@@ -55,5 +55,3 @@ For now, only level 1 has been implemented, but the levels include different typ
 * Game Over screen
 * Try Again logic
 
-## Team Members
-### Jana Puig & Toni Llovera
