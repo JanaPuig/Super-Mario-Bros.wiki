@@ -1,7 +1,7 @@
 
 # Latest Release
 * Download the Latest Release here: https://github.com/JanaPuig/Super-Mario-Bros/releases/tag/Alpha
-* Download the Source Code Here:
+* Download the Source Code Here: https://github.com/JanaPuig/Super-Mario-Bros/tree/main/src
 
 # Super Mario Bros 
 ![SuperMarioBros Logo](https://upload.wikimedia.org/wikipedia/commons/2/2b/Super_Mario_Bros._Logo.svg)
