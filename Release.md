@@ -56,5 +56,4 @@ For now, only level 1 has been implemented, but the levels include different typ
 * Try Again logic
 
 ## Team Members
-![Foto nostre]()
 ### Jana Puig & Toni Llovera
